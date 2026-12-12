@@ -1,9 +1,9 @@
 ### Hi, I'm Nick 👋
 
 Full-stack developer in Sweden who enjoys building things end to end.
-TypeScript, React, Node.js and MongoDB, RabbitMQ and Docker are my everyday tools.
-Mostly worked on an IoT platform.
-Linux, terminal, Monster energy.
+TypeScript, React, Node.js, MongoDB, RabbitMQ and Docker are my everyday tools.
+I've mostly worked on an IoT platform.
+Linux, terminal, Monster Energy.
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-black?style=flat-square&logo=typescript)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
