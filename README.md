@@ -7,6 +7,7 @@ I've mostly worked on an IoT platform.
 
 Linux, terminal, Monster Energy.
 
+
 ![TypeScript](https://img.shields.io/badge/-TypeScript-black?style=flat-square&logo=typescript)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
 ![React](https://img.shields.io/badge/-React-black?style=flat-square&logo=react)
