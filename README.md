@@ -16,4 +16,4 @@ Linux, terminal, Monster Energy and a few AI agents.
 ![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-black?style=flat-square&logo=rabbitmq)
 ![Docker](https://img.shields.io/badge/-Docker-black?style=flat-square&logo=docker)
 ![Linux](https://img.shields.io/badge/-Linux-black?style=flat-square&logo=linux)
-![Bash](https://img.shields.io/badge/-Bash-black?style=flat-square&logo=gnubash)
+![Claude Code](https://img.shields.io/badge/-Claude%20Code-black?style=flat-square&logo=claude)
