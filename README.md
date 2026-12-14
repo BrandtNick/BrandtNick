@@ -5,7 +5,7 @@ TypeScript, React, Node.js, MongoDB, RabbitMQ and Docker are my everyday tools.
 I've mostly worked on an IoT platform.
 
 
-Linux, terminal, Monster Energy.
+Linux, terminal, Monster Energy and a few AI agents.
 
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-black?style=flat-square&logo=typescript)
