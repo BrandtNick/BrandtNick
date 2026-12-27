@@ -25,5 +25,5 @@
 ![Fuel: Monster Energy](https://img.shields.io/badge/Fuel-Monster%20Energy-black?style=flat-square&labelColor=30363d)
 
 #### 🎯 Focus
-- <sub>Turning ideas into working products</sub>
-- <sub>Exploring what AI agents can do</sub>
+- Turning ideas into working products
+- Exploring what AI agents can do
